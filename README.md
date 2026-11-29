@@ -10,7 +10,7 @@ I build security tools for **software supply chains** and **networks**, and I co
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**pkgxray**](https://github.com/adamsjack711-ux/pkgxray) | Checks npm packages and MCP servers before install: static analysis with cited SAFE / REVIEW / BLOCK verdicts. Never runs package code. [On npm](https://www.npmjs.com/package/pkgxray) · [pkgxray.ca](https://pkgxray.ca) | Node.js |
+| [**pkgxray**](https://github.com/adamsjack711-ux/pkgxray) | A pre-install firewall for AI coding agents, with cited SAFE / REVIEW / BLOCK verdicts. Default static scans do not run package code. [No-key MCP setup](https://github.com/adamsjack711-ux/pkgxray/blob/main/docs/mcp.md). [On npm](https://www.npmjs.com/package/pkgxray) · [pkgxray.ca](https://pkgxray.ca) | Node.js |
 | [**Adaptive Hybrid**](https://github.com/adamsjack711-ux/adaptive-hybrid) | Research prototype that swaps post-quantum key exchange algorithms mid-session after three signed votes. [Live demo](https://github.com/adamsjack711-ux/adaptive-hybrid#live-demo) · [Planned benchmark](https://github.com/adamsjack711-ux/adaptive-hybrid#planned-benchmark) | Python · NATS JetStream · Tamarin · ProVerif |
 | [**stik-cli**](https://github.com/adamsjack711-ux/stik-cli) | Passive network watcher: plain-English LAN inventory, alerts when a new device joins | Go · gopacket |
 | [**HexPath**](https://github.com/adamsjack711-ux/HexPath) | *(TRU group project, in planning)* IPv6 discovery, CVE enrichment, and attack-path analysis | — |
